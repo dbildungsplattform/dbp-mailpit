@@ -56,7 +56,7 @@ jobs:
 
   # Helm Chart
   scan_helm:
-    uses: dBildungsplattform/dbp-github-workflows/.github/workflows/check-helm-kics.yaml@aaf2e07d43405e7175e97077fd9f7d184e5cb959 # 8.6.4
+    uses: dBildungsplattform/dbp-github-workflows/.github/workflows/check-helm-kics.yaml@d8a263ee64800c288ed8d6cb0bd5b16dcbe65f99 # 8.7.1
     permissions:
       contents: read
 
